@@ -136,5 +136,5 @@ The **First-Year Engineering PYQs Portal** was built with a practical student-fi
 ---
 
 <p align="center">
-  Made with <img src="heart.svg" width="18" height="18" align="absmiddle" alt="heart" /> by Inayat Shaikh
+  Made with <img src="https://github.com/user-attachments/assets/9c8095dd-a507-4673-850d-2c5c6885e5f9" width="18" height="18" align="absmiddle" alt="heart" /> by Inayat Shaikh
 </p>
